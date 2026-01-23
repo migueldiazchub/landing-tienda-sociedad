@@ -39,6 +39,7 @@ a.header_link {
 .section {
     width: 100%;
     min-height: 500px;
+    background-color: white;
 }
 
 #hero {
@@ -49,8 +50,44 @@ a.header_link {
     background-color: rgb(255, 150, 51);
 }
 
-#features {
+.caja_value_proposition {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 70%;
+    height: 80%;
+    margin: auto;
+}
 
+#caja_value_proposition_izquierda {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    height: 100%;
+}
+
+#value_proposition_nombre {
+    font-family: 'ink free';
+    font-weight: bolder;
+    font-size: 80px;
+    margin-left: 10%;
+    align-content: center;
+    height: 20%;
+}
+
+#value_proposition_texto {
+    text-align: justify;
+    height: 80%;
+}
+
+#caja_value_proposition_derecha {
+    width: 35%;
+    height: 100%;
+    border: 1px solid white;
+}
+
+#features {
+    
 }
 
 #brands {
