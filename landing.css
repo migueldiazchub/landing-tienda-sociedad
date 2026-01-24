@@ -1,5 +1,6 @@
 body {
     font-family: arial;
+    font-size: larger;
     margin: 0;
 }
 
@@ -38,7 +39,7 @@ a.header_link {
 
 .section {
     width: 100%;
-    min-height: 500px;
+    min-height: 750px;
     background-color: white;
 }
 
@@ -48,6 +49,9 @@ a.header_link {
 
 #value_proposition {
     background-color: rgb(255, 150, 51);
+    height: 700px;
+
+    align-content: center;
 }
 
 .caja_value_proposition {
@@ -87,11 +91,63 @@ a.header_link {
 }
 
 #features {
-    
+    min-height: 750px;
+    height: 750px;
+
+    align-content: center;
+}
+
+.caja_features {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 80%;
+    height: 90%;
+    margin: auto;
+}
+
+#caja_features_arriba {
+    width: 100%;
+    height: 15%;
+    text-align: center;
+    align-content: center;
+    margin: auto;
+}
+
+#caja_features_abajo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-self: center;
+    width: 100%;
+    height: 100%;
+}
+
+.item_features {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    height: 100%;
+}
+
+.features_imagen {
+    height: 50%;
+    border: 1px solid white;
+}
+
+.features_texto {
+    height: 50%;
+    text-align: center;
+}
+
+.features_texto_header {
+    margin: 10px auto;
+    align-content: center;
 }
 
 #brands {
     background-color: rgb(255, 150, 51);
+    min-height: 250px;
 }
 
 #how_it_works {
