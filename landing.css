@@ -44,6 +44,7 @@ a.header_link {
     height: 700px;
 
     background-image: url("section-images/heroTransparent.png");
+    background-size: cover;
 }
 
 .caja_hero {
