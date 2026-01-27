@@ -1,15 +1,11 @@
 body {
-    font-family: arial;
-    font-size: larger;
+    font-family: Verdana;
+    font-size: large;
     margin: 0;
 }
 
-div {
-    border: solid 1px black;
-}
-
 header {
-    background-color: rgb(165, 57, 57);
+    background-color: rgb(167, 22, 22);
     
     width: 100%;
     height: 55px;
@@ -61,23 +57,14 @@ a.header_link {
     align-items: end;
 }
 
-.hero_logo {
-    width: 50%;
-    height: 50%;
-}
-
-img.logo {
-    width: 100%;
-    height: 100%;
-}
-
 .hero_texto {
     width: 60%;
     height: 30%;
 
-    font-size: 40px;
+    font-size: 36px;
     font-style: italic;
     text-shadow: rgb(255, 150, 51) 0 0 10px;
+    text-align: right;
 }
 
 #value_proposition {
@@ -85,6 +72,8 @@ img.logo {
     height: 700px;
 
     align-content: center;
+
+    text-shadow: #ffffff 1px 1px 3px;
 }
 
 .caja_value_proposition {
@@ -120,14 +109,19 @@ img.logo {
 #caja_value_proposition_derecha {
     width: 38%;
     height: 100%;
-    border: 1px solid white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 #features {
-    min-height: 750px;
-    height: 750px;
+    min-height: 700px;
+    height: 700px;
 
     align-content: center;
+
+    text-shadow: rgb(255, 169, 88) 1px 1px 3px;
 }
 
 .caja_features {
@@ -165,7 +159,6 @@ img.logo {
 
 .features_imagen {
     height: 50%;
-    border: 1px solid white;
     border-radius: 20px;
 }
 
@@ -226,6 +219,8 @@ img.logo {
     height: 500px;
 
     align-content: center;
+
+    text-shadow: rgb(255, 169, 88) 1px 1px 3px;
 }
 
 .caja_how_it_works {
@@ -247,7 +242,10 @@ img.logo {
 #caja_how_it_works_izquierda {
     width: 35%;
     height: 100%;
-    border: 1px solid white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 #how_it_works_header {
@@ -264,6 +262,8 @@ img.logo {
     height: 500px;
 
     align-content: center;
+
+    text-shadow: #ffffff 1px 1px 3px;
 }
 
 .caja_call_to_action {
@@ -309,10 +309,8 @@ img.logo {
 
 .horarios_caja {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: space-between;
-    
-    text-align: center;
 }
 
 .texto_horarios {
@@ -320,13 +318,15 @@ img.logo {
 }
 
 .horarios_grid {
+    width: 80%;
+
     display: grid;
     grid-template-areas: 
         "row1 row1"
         "row2left row2right"
         "row3 row3"
-        "row4 .";
-    gap: 2px;
+        "row4 row4";
+    gap: 3px;
 }
 
 .row1 {grid-area: row1;}
