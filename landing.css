@@ -166,6 +166,22 @@ img.logo {
 .features_imagen {
     height: 50%;
     border: 1px solid white;
+    border-radius: 20px;
+}
+
+#features_tienda {
+    background-image: url("section-images/tienda.jpg");
+    background-size: cover;
+}
+
+#features_zonajuego {
+    background-image: url("section-images/zonajuego.jpg");
+    background-size: cover;
+}
+
+#features_tablon {
+    background-image: url("section-images/tablon.jpeg");
+    background-size: cover;
 }
 
 .features_texto {
@@ -269,7 +285,10 @@ img.logo {
 #caja_call_to_action_derecha {
     width: 60%;
     height: 100%;
-    border: 1px solid white;
+    border-radius: 10px;
+
+    background-image: url("section-images/mapa.png");
+    background-size: cover;
 }
 
 #call_to_action_header {
@@ -279,6 +298,42 @@ img.logo {
 .call_to_action_texto {
     text-align: justify;
 }
+
+.call_to_action_datos {
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.horarios_caja {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+    text-align: center;
+}
+
+.texto_horarios {
+    margin-top: 0;
+}
+
+.horarios_grid {
+    display: grid;
+    grid-template-areas: 
+        "row1 row1"
+        "row2left row2right"
+        "row3 row3"
+        "row4 .";
+    gap: 2px;
+}
+
+.row1 {grid-area: row1;}
+.row2left {grid-area: row2left;}
+.row2right {grid-area: row2right;}
+.row3 {grid-area: row3;}
+.row4 {grid-area: row4;}
 
 footer {
     background-color: black;
@@ -291,7 +346,7 @@ footer {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    width: 50%;
+    width: 70%;
     height: 100%;
     margin: auto;
 }
@@ -309,5 +364,6 @@ footer {
 #contacto_derecha {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 20px;
 }
