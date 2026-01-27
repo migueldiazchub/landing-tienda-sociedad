@@ -39,12 +39,45 @@ a.header_link {
 
 .section {
     width: 100%;
-    min-height: 750px;
-    background-color: white;
+    min-height: 700px;
+    background-color: #fdfbd4;
 }
 
 #hero {
+    min-height: 700px;
+    height: 700px;
 
+    background-image: url("section-images/heroTransparent.png");
+}
+
+.caja_hero {
+    width: 90%;
+    height: 100%;
+    margin-right: 10%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+}
+
+.hero_logo {
+    width: 50%;
+    height: 50%;
+}
+
+img.logo {
+    width: 100%;
+    height: 100%;
+}
+
+.hero_texto {
+    width: 60%;
+    height: 30%;
+
+    font-size: 40px;
+    font-style: italic;
+    text-shadow: rgb(255, 150, 51) 0 0 10px;
 }
 
 #value_proposition {
@@ -58,7 +91,7 @@ a.header_link {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    width: 70%;
+    width: 90%;
     height: 80%;
     margin: auto;
 }
@@ -85,7 +118,7 @@ a.header_link {
 }
 
 #caja_value_proposition_derecha {
-    width: 35%;
+    width: 38%;
     height: 100%;
     border: 1px solid white;
 }
@@ -101,14 +134,14 @@ a.header_link {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    width: 80%;
+    width: 90%;
     height: 90%;
     margin: auto;
 }
 
 #caja_features_arriba {
     width: 100%;
-    height: 15%;
+    height: 30%;
     text-align: center;
     align-content: center;
     margin: auto;
@@ -147,14 +180,14 @@ a.header_link {
 
 #brands {
     background-color: rgb(255, 150, 51);
-    min-height: 400px;
+    min-height: 350px;
     height: 350px;
     align-content: center;
 }
 
 .caja_brands {
-    width: 60%;
-    height: 90%;
+    width: 75%;
+    height: 100%;
     margin: auto;
     
     display: grid;
@@ -229,12 +262,12 @@ a.header_link {
 #caja_call_to_action_izquierda {
     display: flex;
     flex-direction: column;
-    width: 60%;
+    width: 35%;
     height: 100%;
 }
 
 #caja_call_to_action_derecha {
-    width: 35%;
+    width: 60%;
     height: 100%;
     border: 1px solid white;
 }
