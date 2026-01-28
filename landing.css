@@ -161,6 +161,14 @@ a.header_link {
 .features_imagen {
     height: 50%;
     border-radius: 20px;
+
+    position: relative;
+    top: 0;
+    transition: top ease 0.5s;
+}
+
+.features_imagen:hover {
+    top: -10px;
 }
 
 #features_tienda {
