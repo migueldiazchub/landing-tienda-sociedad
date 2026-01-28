@@ -196,6 +196,16 @@ a.header_link {
     align-content: center;
 }
 
+.features_link {
+    color: black;
+    text-shadow: rgb(255, 169, 88) 1px 1px 3px;
+    text-decoration: none;
+}
+
+.features_link:hover {
+    color: rgb(75, 75, 75);
+}
+
 #brands {
     background-color: rgb(255, 150, 51);
     min-height: 350px;
